@@ -7,9 +7,9 @@
 ### A registered user has access to the following:
 
 ## Movies
-* View all movies and shows
-* View movies or shows by category
+* View all movies
+* View movies by category
 
 ## Watchlist
-* Add a movie or show to their watchlist
-* Remove a movie or show from their watchlist
+* Add a movie to their watchlist
+* Remove a movie from their watchlist
